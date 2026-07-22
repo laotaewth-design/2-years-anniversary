@@ -1,0 +1,1063 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Tahoma",sans-serif;
+}
+
+
+body{
+
+    background:
+    linear-gradient(
+    135deg,
+    #1a001f,
+    #800040,
+    #ff6b81
+    );
+
+    color:white;
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+}
+
+
+
+
+/* หน้าใส่รหัส */
+
+#lockScreen{
+
+    position:fixed;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    radial-gradient(
+    circle,
+    #ff758c,
+    #4b0026
+    );
+
+    z-index:999;
+
+
+}
+
+
+
+.gift{
+
+    font-size:100px;
+
+    animation:
+    bounce 1.5s infinite;
+
+}
+
+
+
+#lockScreen h1{
+
+    margin:20px;
+
+    font-size:35px;
+
+}
+
+
+
+#password{
+
+    padding:15px;
+
+    width:250px;
+
+    border-radius:30px;
+
+    border:none;
+
+    text-align:center;
+
+    font-size:18px;
+
+    outline:none;
+
+}
+
+
+
+button{
+
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#ff3366;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+
+/* ดาว */
+
+#stars{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+background-image:
+radial-gradient(white 1px,transparent 1px);
+
+background-size:50px 50px;
+
+opacity:.3;
+
+z-index:-1;
+
+}
+
+
+
+
+
+
+
+/* หน้าแรก */
+
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+}
+
+
+
+.box{
+
+background:
+rgba(255,255,255,.15);
+
+backdrop-filter:blur(15px);
+
+padding:50px;
+
+border-radius:40px;
+
+text-align:center;
+
+box-shadow:
+0 20px 50px #0005;
+
+
+}
+
+
+
+.hero h1{
+
+font-size:50px;
+
+animation:fadeDown 2s;
+
+}
+
+
+
+.hero h2{
+
+margin-top:20px;
+
+font-weight:normal;
+
+}
+
+
+
+
+
+
+
+
+/* ส่วนต่างๆ */
+
+
+.counter,
+.letter,
+.gallery,
+.love{
+
+margin:30px auto;
+
+padding:40px 20px;
+
+width:90%;
+
+max-width:900px;
+
+background:
+rgba(255,255,255,.15);
+
+backdrop-filter:blur(15px);
+
+border-radius:40px;
+
+text-align:center;
+
+
+}
+
+
+
+
+
+#time{
+
+font-size:35px;
+
+margin-top:30px;
+
+font-weight:bold;
+
+}
+
+
+
+
+
+
+
+/* จดหมาย */
+
+
+#loveText{
+
+font-size:22px;
+
+line-height:2;
+
+margin-top:30px;
+
+min-height:150px;
+
+}
+
+
+
+
+
+
+
+/* รูป */
+
+
+.photos{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+
+
+.photos img{
+
+width:260px;
+
+height:330px;
+
+object-fit:cover;
+
+border-radius:25px;
+
+box-shadow:
+0 10px 30px #0007;
+
+transition:.5s;
+
+}
+
+
+
+.photos img:hover{
+
+transform:
+translateY(-15px)
+scale(1.05);
+
+}
+
+
+
+
+
+
+
+
+/* หัวใจ */
+
+
+.heart{
+
+position:fixed;
+
+font-size:25px;
+
+animation:
+heartFall linear forwards;
+
+pointer-events:none;
+
+}
+
+
+
+@keyframes heartFall{
+
+
+0%{
+
+transform:
+translateY(-10vh)
+rotate(0deg);
+
+opacity:1;
+
+}
+
+
+100%{
+
+transform:
+translateY(110vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+
+
+
+
+
+
+/* กอด */
+
+
+.love button{
+
+background:#ff477e;
+
+color:white;
+
+}
+
+
+
+.boom{
+
+position:fixed;
+
+font-size:40px;
+
+animation:
+explode 1s forwards;
+
+}
+
+
+
+@keyframes explode{
+
+
+from{
+
+transform:scale(0);
+
+opacity:1;
+
+}
+
+
+to{
+
+transform:
+scale(3)
+translateY(-100px);
+
+opacity:0;
+
+}
+
+}
+
+
+
+
+
+
+
+
+footer{
+
+text-align:center;
+
+padding:40px;
+
+opacity:.8;
+
+}
+
+
+
+
+
+
+
+
+/* Animation */
+
+
+@keyframes bounce{
+
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+
+50%{
+
+transform:translateY(-30px);
+
+}
+
+
+}
+
+
+
+
+@keyframes fadeDown{
+
+
+from{
+
+opacity:0;
+
+transform:
+translateY(-50px);
+
+}
+
+
+to{
+
+opacity:1;
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* มือถือ */
+
+
+@media(max-width:600px){
+
+
+.hero h1{
+
+font-size:35px;
+
+}
+
+
+.box{
+
+padding:30px;
+
+}
+
+
+
+#time{
+
+font-size:25px;
+
+}
+
+
+
+.photos img{
+
+width:90%;
+
+height:350px;
+
+}
+
+
+}
+
+/* MOBILE APP MODE */
+
+
+html,body{
+
+width:100%;
+
+height:100%;
+
+overflow-x:hidden;
+
+}
+
+
+
+#main{
+
+min-height:100vh;
+
+padding-bottom:80px;
+
+}
+
+
+
+/* Splash */
+
+
+#splash{
+
+position:fixed;
+
+width:100%;
+
+height:100vh;
+
+background:
+linear-gradient(
+135deg,
+#ff477e,
+#800040
+);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+animation:hideSplash 3s forwards;
+
+}
+
+
+
+.splash-heart{
+
+font-size:100px;
+
+animation:pulse 1s infinite;
+
+}
+
+
+
+@keyframes hideSplash{
+
+
+0%,80%{
+
+opacity:1;
+
+}
+
+
+100%{
+
+opacity:0;
+
+visibility:hidden;
+
+}
+
+}
+
+
+
+@keyframes pulse{
+
+
+50%{
+
+transform:scale(1.3);
+
+}
+
+}
+
+
+
+
+
+
+
+/* Bottom App Menu */
+
+
+.bottom-nav{
+
+
+position:fixed;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+height:70px;
+
+
+background:
+rgba(255,255,255,.15);
+
+
+backdrop-filter:blur(20px);
+
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+
+border-radius:
+30px 30px 0 0;
+
+
+z-index:1000;
+
+
+}
+
+
+
+.bottom-nav button{
+
+
+font-size:25px;
+
+background:none;
+
+color:white;
+
+margin:0;
+
+padding:10px;
+
+}
+
+
+/* =========================
+ COSMIC UNIVERSE
+========================= */
+
+
+body{
+
+background:#020014;
+
+}
+
+
+
+.space{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+z-index:-10;
+
+background:
+
+radial-gradient(
+circle at center,
+#24104f,
+#020014 70%
+);
+
+
+}
+
+
+
+
+
+/* ดาว */
+
+.star{
+
+
+position:absolute;
+
+width:3px;
+
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:
+
+twinkle 2s infinite alternate;
+
+
+}
+
+
+
+@keyframes twinkle{
+
+
+from{
+
+opacity:.2;
+
+transform:scale(.5);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:scale(2);
+
+}
+
+
+}
+
+
+
+
+
+/* พระจันทร์ */
+
+
+.moon{
+
+
+position:absolute;
+
+right:10%;
+
+top:15%;
+
+
+width:120px;
+
+height:120px;
+
+
+border-radius:50%;
+
+
+background:
+
+radial-gradient(
+circle,
+#fff,
+#ddd
+);
+
+
+box-shadow:
+
+0 0 50px white;
+
+
+animation:
+
+floatMoon 6s infinite alternate;
+
+
+}
+
+
+
+
+
+@keyframes floatMoon{
+
+
+from{
+
+transform:translateY(0);
+
+}
+
+
+to{
+
+transform:translateY(30px);
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+/* ดาวเคราะห์ */
+
+
+.planet{
+
+
+position:absolute;
+
+left:-100px;
+
+bottom:20%;
+
+
+width:220px;
+
+height:220px;
+
+
+border-radius:50%;
+
+
+background:
+
+linear-gradient(
+45deg,
+#ff477e,
+#6a0572
+);
+
+
+box-shadow:
+
+0 0 60px #ff477e;
+
+
+animation:
+
+rotatePlanet 20s linear infinite;
+
+
+}
+
+
+
+
+@keyframes rotatePlanet{
+
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+
+
+
+
+
+
+/* กล่องข้อความ */
+
+
+.cosmic-box{
+
+
+background:
+
+rgba(255,255,255,.12);
+
+
+backdrop-filter:
+
+blur(20px);
+
+
+padding:40px;
+
+
+border-radius:40px;
+
+
+box-shadow:
+
+0 0 50px #ff477e;
+
+
+}
+
+
+
+.cosmic-box h1{
+
+
+font-size:45px;
+
+
+text-shadow:
+
+0 0 20px #ff477e;
+
+
+}
+
+
+
+
+
+
+/* ดาวตก */
+
+
+.shooting{
+
+
+position:absolute;
+
+width:150px;
+
+height:2px;
+
+
+background:
+
+linear-gradient(
+90deg,
+white,
+transparent
+);
+
+
+animation:
+
+shoot 2s linear;
+
+
+}
+
+
+
+@keyframes shoot{
+
+
+from{
+
+transform:
+translate(0,0);
+
+opacity:1;
+
+}
+
+
+to{
+
+transform:
+translate(500px,500px);
+
+opacity:0;
+
+}
+
+
+}
